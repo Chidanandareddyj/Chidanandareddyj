@@ -1,105 +1,29 @@
-<div align="center">
+<p align="center">
+  <img src="assets/header.svg" alt="Chidananda Reddy, B.Tech CSE, VIT-AP" width="100%" />
+</p>
 
-# Chidananda Reddy Jonnala
+I'm a B.Tech CSE student at VIT-AP. I build AI and full-stack products, and tooling for coding agents.
 
-### Full-Stack • Cloud • Systems
+[Portfolio](https://www.chidanandareddy.tech/) · [LinkedIn](https://www.linkedin.com/in/chidananda-reddy-jonnala/) · [X @jlcreddy17](https://x.com/jlcreddy17)
 
-</div>
+## Projects
 
----
+**[OptionPilot](https://optionpilot.tech)** · [code](https://github.com/Chidanandareddyj/OptionPilot)
 
-## About
+Options strategy analysis for NSE F&O. It prices 12 multi-leg strategies on live Upstox option chains and shows payoff, max profit and loss, and breakeven.
 
-CS undergradI ship production-shaped products: AWS-backed CMS work, Dockerized Python pipelines, and Next.js apps.
+**[ByteLearn](https://bytelearn17.vercel.app)** · [frontend](https://github.com/Chidanandareddyj/Byte_Learn_17) · [backend](https://github.com/Chidanandareddyj/Byte_Learn_17_backend)
 
-Currently looking for a **paid remote internship** in cloud / full-stack.
+Turns a prompt into a chalkboard-style animated lesson, narrated in English. Next.js on Vercel, with a Docker worker on EC2 that plans, narrates and renders with Manim.
 
-- ☁️ Deployed and ran Strapi on **AWS EC2 + RDS PostgreSQL + S3 + IAM**
-- 🐳 Containerized a prompt-to-video pipeline with **Docker Compose**
-- 📈 Built an options engine on live **Upstox** chains
-- 🛠️ Publish tools, not just demos — CLI, APIs, and live sites
+**[codehand](https://github.com/Chidanandareddyj/codehand)** · [npm](https://www.npmjs.com/package/codehand)
+
+Lets an AI bot hand coding work to a local coding agent (OpenCode, Claude Code, Codex CLI, Antigravity) on the same computer, through MCP or the CLI. Try it with `npx -y codehand`.
+
+**[feature-review](https://github.com/Chidanandareddyj/featurereview)** · [npm](https://www.npmjs.com/package/feature-review)
+
+Route-level code review for Next.js apps. It maps each route into a feature, reviews it with the Cursor SDK, and checks the evidence behind every finding.
 
 ## Stack
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,python,cpp,nodejs,express,fastapi,tailwind" alt="Languages and frameworks" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=aws,gcp,docker,linux,nginx,git,github,githubactions,vercel" alt="Cloud and DevOps" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,prisma,supabase,postman,vscode,cursor" alt="Data and tools" />
-</div>
----
-
-## GitHub Stats
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Chidanandareddyj&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chidanandareddyj&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Chidanandareddyj&theme=tokyonight&hide_border=true&locale=en" alt="GitHub streak" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Chidanandareddyj&theme=tokyo-night&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&hide_border=true" alt="Contribution graph" />
-</div>
-
----
-
-## Featured Work
-
-<div align="center">
-  <a href="https://github.com/Chidanandareddyj/OptionPilot">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Chidanandareddyj&repo=OptionPilot&theme=tokyonight&hide_border=true" alt="OptionPilot" />
-  </a>
-  <a href="https://github.com/Chidanandareddyj/Byte_Learn_17">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Chidanandareddyj&repo=Byte_Learn_17&theme=tokyonight&hide_border=true" alt="Byte Learn" />
-  </a>
-</div>
-
-<div align="center">
-  <a href="https://github.com/Chidanandareddyj/featurereview">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Chidanandareddyj&repo=featurereview&theme=tokyonight&hide_border=true" alt="Feature Review" />
-  </a>
-</div>
-
-| Project | What it does | Stack | Links |
-| --- | --- | --- | --- |
-| **OptionPilot** | Options-strategy engine for 14 multi-leg NSE F&O setups. Live Upstox chains → payoff tables, max P/L, breakevens, EV ranking. | Next.js, TypeScript, Prisma, Neon | [Repo](https://github.com/Chidanandareddyj/OptionPilot) · [Live](https://optionpilot.tech) |
-| **Byte Learn** | Prompt-to-video platform for educational / math animations. Dockerized Manim pipeline, async webhooks, PostgreSQL status schema. | Next.js, FastAPI, Docker, Prisma, Supabase | [Frontend](https://github.com/Chidanandareddyj/Byte_Learn_17) · [Backend](https://github.com/Chidanandareddyj/Byte_Learn_17_backend) · [Live](https://bytelearn-chidananda-reddy.vercel.app) |
-| **Feature Review** | AI code-review CLI for Next.js. Maps routes, reviews with Cursor SDK, validates evidence paths, cuts false positives. | TypeScript, Node.js, Cursor SDK | [Repo](https://github.com/Chidanandareddyj/featurereview) |
-| **AI Jobs India** | Job discovery surface for AI / tech roles in India. | TypeScript, Next.js | [Repo](https://github.com/Chidanandareddyj/ai-jobs-india) · [Live](https://ai-jobs-india.vercel.app) |
-
----
-
-## Experience
-
-**Full Stack Developer Intern**  · Apr 2025 – Jun 2026
-- Redeveloped the university site: +30% engagement, +18% conversions, −12% bounce
-- Ran Strapi CMS on AWS EC2 with RDS PostgreSQL, S3 media, and IAM roles
-- Standardized content collections → −40% retrieval time, 99.9% uptime during publishes
-
-**Software Developer** · Sripto Pvt. Ltd · Jun 2025 – Nov 2025
-- Avatar workflows in the APIs module (dataset selection, logs, testing) → 40% faster onboarding
-- Cookie-aware HTTP client across request methods → −25% API errors, cleaner IAM user data flows
-
----
-
-
-**App layer:** Next.js · React · Node.js · Express · FastAPI · Prisma · PostgreSQL
-**Languages:** TypeScript · JavaScript · Python · C/C++ · SQL  
-**Cloud:** AWS (EC2, RDS, S3, IAM) · GCP · Vercel · Supabase · Neon  
-**DevOps:** Docker · Docker Compose · GitHub · Linux  
-
----
-
-<div align="center">
-
-**Open to internships** — cloud, backend, or full-stack · remote or India
-
-[Email](mailto:chidanandareddyjonnala@gmail.com) · [Portfolio](chidanandareddy.tech) · [GitHub](https://github.com/Chidanandareddyj)
-
-<img src="https://komarev.com/ghpvc/?username=Chidanandareddyj&style=flat-square&color=58a6ff&label=profile+views" alt="Profile views" />
-
-</div>
+TypeScript · Python · Next.js · React · FastAPI · Prisma · PostgreSQL · Docker · AWS · Vercel
