@@ -67,7 +67,7 @@ Currently looking for a **paid remote internship** in cloud / full-stack.
 | Project | What it does | Stack | Links |
 | --- | --- | --- | --- |
 | **OptionPilot** | Options-strategy engine for 14 multi-leg NSE F&O setups. Live Upstox chains → payoff tables, max P/L, breakevens, EV ranking. | Next.js, TypeScript, Prisma, Neon | [Repo](https://github.com/Chidanandareddyj/OptionPilot) · [Live](https://optionpilot.tech) |
-| **Byte Learn** | Prompt-to-video platform for educational / math animations. Dockerized Manim pipeline, async webhooks, PostgreSQL status schema. | Next.js, FastAPI, Docker, Prisma, Supabase | [Frontend](https://github.com/Chidanandareddyj/Byte_Learn_17) · [Backend](https://github.com/Chidanandareddyj/Byte_Learn_17_backend) · [Live](https://bytelearn-chidananda-reddy.vercel.app) |
+| **Byte Learn** | Prompt-to-video platform for educational / math animations. Dockerized Manim pipeline, async webhooks, PostgreSQL status schema. | Next.js, FastAPI, Docker, Prisma, Supabase | [Frontend](https://github.com/Chidanandareddyj/Byte_Learn_17) · [Backend](https://github.com/Chidanandareddyj/Byte_Learn_17_backend) · [Live](https://bytelearn17.vercel.app) |
 | **Feature Review** | AI code-review CLI for Next.js. Maps routes, reviews with Cursor SDK, validates evidence paths, cuts false positives. | TypeScript, Node.js, Cursor SDK | [Repo](https://github.com/Chidanandareddyj/featurereview) |
 | **AI Jobs India** | Job discovery surface for AI / tech roles in India. | TypeScript, Next.js | [Repo](https://github.com/Chidanandareddyj/ai-jobs-india) · [Live](https://ai-jobs-india.vercel.app) |
 
@@ -98,7 +98,7 @@ Currently looking for a **paid remote internship** in cloud / full-stack.
 
 **Open to internships** — cloud, backend, or full-stack · remote or India
 
-[Email](mailto:chidanandareddyjonnala@gmail.com) · [Portfolio](chidanandareddy.tech) · [GitHub](https://github.com/Chidanandareddyj)
+[Email](mailto:chidanandareddyjonnala@gmail.com) · [Portfolio](https://www.chidanandareddy.tech/) · [GitHub](https://github.com/Chidanandareddyj)
 
 <img src="https://komarev.com/ghpvc/?username=Chidanandareddyj&style=flat-square&color=58a6ff&label=profile+views" alt="Profile views" />
 
